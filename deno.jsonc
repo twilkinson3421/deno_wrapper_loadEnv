@@ -19,7 +19,7 @@
     "unstable": [ ],
 
     "fmt": {
-        "exclude": [ "**/*.min.*", "**/*.vendor.*" ],
+        "exclude": [ "**/*.min.*", "**/*.vendor.*", "**/*.lock" ],
 
         "indentWidth": 4,
         "lineWidth": 120,
@@ -51,7 +51,7 @@
     },
 
     "lint": {
-        "exclude": [ "**/*.min.*", "**/*.vendor.*" ],
+        "exclude": [ "**/*.min.*", "**/*.vendor.*", "**/*.lock" ],
 
         "rules": {
             "tags": [ "recommended", "jsr", "jsx", "workspace" ],

@@ -2,7 +2,7 @@
   "version": "5",
   "specifiers": {
     "jsr:@std/dotenv@0.225.5": "0.225.5",
-    "jsr:@zerm/result@3": "3.0.0"
+    "jsr:@zerm/result@3.0.0": "3.0.0"
   },
   "jsr": {
     "@std/dotenv@0.225.5": {
@@ -15,7 +15,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/dotenv@0.225.5",
-      "jsr:@zerm/result@3"
+      "jsr:@zerm/result@3.0.0"
     ]
   }
 }
